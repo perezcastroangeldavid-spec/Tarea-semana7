@@ -1,0 +1,4 @@
+Cuando se envía un reporte mediante la ruta POST 
+/reportes, este se almacena en el array reportes. 
+Al consultar la ruta GET /reportes, el servidor devuelve todos los reportes registrados 
+hasta ese momento en formato JSON. Esto permite visualizar la información almacenada mientras el servidor permanece en ejecución.
